@@ -1,0 +1,10 @@
+@import "./Login.css";
+
+/* Use same classes directly */
+.register-wrapper {
+  /* nothing needed – inherited */
+}
+
+.register-card {
+  /* nothing needed – inherited */
+}

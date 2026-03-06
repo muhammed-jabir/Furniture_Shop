@@ -1,0 +1,132 @@
+/* Wrapper */
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2f4f43, #3b5d50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Glass card */
+.login-card {
+  width: 380px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  text-align: center;
+  color: #fff;
+  z-index: 10;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.login-card h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  outline: none;
+  font-size: 14px;
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  background: #f9bf29;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #e0aa1f;
+  transform: translateY(-1px);
+}
+
+/* Links */
+.login-options {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+.login-options a,
+.register-link a {
+  color: #f9bf29;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.register-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+/* Error */
+.error {
+  background: rgba(255, 0, 0, 0.2);
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+/* Smoke effect */
+.smoke {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: rgba(255, 255, 255, 0.08);
+  filter: blur(80px);
+  border-radius: 50%;
+  animation: smokeMove 20s infinite linear;
+}
+
+.smoke1 {
+  top: 20%;
+  left: 10%;
+}
+
+.smoke2 {
+  bottom: 10%;
+  right: 15%;
+  animation-duration: 25s;
+}
+
+.smoke3 {
+  top: 50%;
+  right: 30%;
+  animation-duration: 30s;
+}
+
+@keyframes smokeMove {
+  0% { transform: translate(0, 0); }
+  50% { transform: translate(40px, -30px); }
+  100% { transform: translate(0, 0); }
+}
